@@ -1,6 +1,6 @@
 # Filltora — Learning Roadmap
 
-This roadmap turns the PRD (`prd.md`) into a step-by-step build plan. It respects the rules in `rules.md`:
+This roadmap turns the PRD (`prd.md`) into a step-by-step build plan. The [architecture document](architecture.md) is the structural source of truth — this roadmap says *what* to build and *how to verify it*; the architecture says *why it fits together*. It respects the rules in `rules.md`:
 
 - **You write the code.** Each phase gives you concepts, then concrete tasks, then a check.
 - **Don't jump ahead.** Finish a phase, verify the check, then move on.

@@ -70,7 +70,7 @@ The user's information stays in their control: the profile lives in browser stor
 
 ## Implementation Decisions
 
-The following decisions were taken based on the docs (`description.md`), the learning roadmap, and common extension best practices:
+The following decisions were taken based on the docs (`description.md`), the learning roadmap, the [architecture document](architecture.md), and common extension best practices:
 
 - **Architecture:** Manifest V3 extension with the standard component split — a **content script** (page DOM detection + filling + floating popup), a **background service worker** (lifecycle, events, messaging hub), **extension popup/options page** (profile management), and **storage** (user profile persistence). All communication via `browser.runtime.sendMessage` / `browser.tabs` messaging.
 - **Language & build:** TypeScript throughout; vanilla HTML/CSS for UI; **no React** (learning goal: understand extension fundamentals first); Vite or another lightweight build tool with manifest MV3 support.
